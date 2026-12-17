@@ -124,11 +124,11 @@ modules:
       - type: git
         url: https://github.com/Moonfin-Client/Moonfin-Core.git
         #tag: 3.1.1
-        commit: 89605ffbe8a615eaf777f9edd91ab755f993b533
+        commit: 4d3e7b31edde67164abe4e0e533796116cb0d3ee
         #x-checker-data:
         #  type: git
         #  tag-pattern: '^([0-9.]+)$'
       - type: git
         url: https://github.com/flutter/flutter.git
-        tag: 3.47.7
+        tag: 3.47.9
         dest: flutter
